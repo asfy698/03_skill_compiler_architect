@@ -1,0 +1,8 @@
+{
+    "vad_threshold": 0.01,
+    "stt_model": "mock",
+    "llm_model": "mock",
+    "tts_voice": "default",
+    "fer_enabled": true,
+    "alert_phone": "+1234567890"
+}

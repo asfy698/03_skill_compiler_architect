@@ -1,0 +1,20 @@
+[project]
+name = "speech-to-speech-system"
+version = "0.1.0"
+description = "Speech-to-speech system with dynamic configuration, performance logging, event bus, MQTT handler, and pipeline components."
+readme = "PROJECT.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "websockets",
+    "httpx",
+    "paho-mqtt",
+    "psutil",
+    "numpy",
+    "pydantic",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
